@@ -31,3 +31,5 @@ opa eval -f pretty -d policy/security.rego -i policy/example-allowed.json data.i
 Первый пример даёт отказы, второй — пустой набор. Политики пока запускаются отдельно от трёх заданий CI.
 
 [Открыть блокнот в Google Colab](https://colab.research.google.com/github/MaxEsp07/devsecops-pr13/blob/colab/pr13.ipynb)
+
+Проверка исправленной версии выполняется в учебном Pull Request.
