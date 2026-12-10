@@ -1,8 +1,5 @@
-import os
-
-DB_HOST = os.environ["DB_HOST"]
-DB_USER = os.environ["DB_USER"]
-DB_PASSWORD = os.environ["DB_PASSWORD"]
-API_TOKEN = os.environ["API_TOKEN"]
-SMTP_PASSWORD = os.environ["SMTP_PASSWORD"]
-DEBUG = False
+DB_HOST = "db.internal.local"
+DB_USER = "portal"
+DB_PASSWORD = "Pa$$w0rd2024"
+API_TOKEN = "LAB-ONLY-API-TOKEN-0001"
+DEBUG = True
