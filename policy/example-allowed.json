@@ -1,0 +1,7 @@
+{
+  "ingress": [
+    {"protocol": "tcp", "from_port": 22, "to_port": 22, "cidr": "10.0.5.0/24"},
+    {"protocol": "tcp", "from_port": 443, "to_port": 443, "cidr": "0.0.0.0/0"}
+  ],
+  "buckets": [{"name": "college-docs", "public_block": true}]
+}
